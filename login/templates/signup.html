@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup Page</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f2f2f2; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;">
+    <div style="background-color: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); width: 300px;">
+        <h2 style="text-align: center; color: #333;">Signup</h2>
+        {% if messages %}
+            <ul>
+                {% for message in messages %}
+                    <li style="color: red;">{{ message }}</li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+        <form method="POST" action="{% url 'signup' %}"> 
+            {% csrf_token %}
+            <label for="firstname" style="display: block; margin-bottom: 8px; color: #333;">First Name:</label>
+            <input type="text" id="firstname" name="firstname" style="width: 100%; padding: 8px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 4px;">
+            
+            <label for="lastname" style="display: block; margin-bottom: 8px; color: #333;">Last Name:</label>
+            <input type="text" id="lastname" name="lastname" style="width: 100%; padding: 8px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 4px;">
+            
+            <label for="email" style="display: block; margin-bottom: 8px; color: #333;">Email:</label>
+            <input type="email" id="email" name="email" style="width: 100%; padding: 8px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 4px;">
+            
+            <label for="password" style="display: block; margin-bottom: 8px; color: #333;">Password:</label>
+            <input type="password" id="password" name="password" style="width: 100%; padding: 8px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 4px;">
+            
+            <label for="confirmpassword" style="display: block; margin-bottom: 8px; color: #333;">Confirm Password:</label>
+            <input type="password" id="confirmpassword" name="confirmpassword" style="width: 100%; padding: 8px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 4px;">
+            
+            <button type="submit" style="width: 100%; padding: 10px; background-color: #4CAF50; color: white; border: none; border-radius: 4px; cursor: pointer;">Signup</button>
+        </form>
+    </div>
+</body>
+</html>

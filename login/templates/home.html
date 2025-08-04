@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f2f2f2; margin: 0; padding: 0;">
+    <div style="display: flex; justify-content: space-between; align-items: center; padding: 30px; border-radius: 10px; background-color: #4CAF50; color: white;">
+        <span style="font-size: 24px;">Welcome, <strong>{{ user.first_name }}!</strong></span>
+        <div>
+            <a href="{% url 'login' %}" style="background-color: #310853; color: white; text-decoration: none; padding: 15px 25px; border-radius: 8px; margin-right: 10px;">Login</a>
+            <a href="{% url 'signup' %}" style="background-color: #b3d10a; color: rgb(7, 0, 0); text-decoration: none; padding: 15px 25px; border-radius: 8px;">Register</a>
+            <a href="{% url 'logout' %}" style="background-color: #b7d8bf; color: rgb(19, 0, 0); text-decoration: none; padding: 15px 25px; border-radius: 8px; margin-left: 10px;">Log Out</a>
+        </div>
+    </div>
+    
+    <div style="display: flex; justify-content: center; align-items: center; padding: 30px; background-color: #fff; color: #333;">
+        <div style="max-width: 800px; text-align: center;">
+            <h1 style="font-size: 36px;">Pests and Their Impact on Agriculture</h1>
+            <p style="font-size: 18px;">Pests can have a devastating impact on agriculture, affecting crop yields, farmer livelihoods, and the food we eat. They can cause significant damage to crops, leading to reduced harvests and increased costs for farmers. This, in turn, can result in higher food prices and reduced availability of certain products.</p>
+            <p style="font-size: 18px;">Effective pest management is crucial for maintaining the health of agricultural ecosystems and ensuring food security. Innovations in pest control and sustainable farming practices are essential to combat these challenges.</p>
+            <a href="https://example.com/more-about-pests" style="display: inline-block; background-color: #4CAF50; color: white; text-decoration: none; padding: 15px 25px; border-radius: 8px; margin-top: 20px;">Learn More</a>
+        </div>
+    </div>
+</body>
+</html>
